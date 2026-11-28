@@ -74,6 +74,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0134-gas-station) |
 | [0561-array-partition](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0605-can-place-flowers) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1903-largest-odd-number-in-string](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1903-largest-odd-number-in-string) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2078-two-furthest-houses-with-different-colors) |
@@ -182,6 +183,7 @@
 | [0525-contiguous-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0682-baseball-game) |
