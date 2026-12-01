@@ -173,6 +173,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0134-gas-station) |
+| [0152-maximum-product-subarray](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -257,6 +258,7 @@
 | [0118-pascals-triangle](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0152-maximum-product-subarray](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0918-maximum-sum-circular-subarray) |
 ## Prefix Sum
 |  |
