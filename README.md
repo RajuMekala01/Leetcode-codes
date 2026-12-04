@@ -23,6 +23,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1768-merge-strings-alternately) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -57,6 +58,7 @@
 | [2744-find-maximum-number-of-string-pairs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3174-clear-digits](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3174-clear-digits) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
