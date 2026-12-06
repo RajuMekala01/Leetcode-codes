@@ -63,6 +63,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0231-power-of-two) |
