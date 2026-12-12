@@ -77,6 +77,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3360-stone-removal-game](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3360-stone-removal-game) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3945-digit-frequency-score](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3945-digit-frequency-score) |
 ## Greedy
 |  |
@@ -93,6 +94,7 @@
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2182-construct-string-with-repeat-limit](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2182-construct-string-with-repeat-limit) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -149,6 +151,7 @@
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2974-minimum-number-game](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2974-minimum-number-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -245,6 +248,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3668-restore-finishing-order) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
