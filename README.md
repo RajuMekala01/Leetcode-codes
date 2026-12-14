@@ -70,6 +70,7 @@
 | [0007-reverse-integer](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0231-power-of-two) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1352-product-of-the-last-k-numbers) |
 | [1512-number-of-good-pairs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1512-number-of-good-pairs) |
@@ -200,6 +201,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0217-contains-duplicate) |
@@ -402,6 +404,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Interactive
 |  |
@@ -479,4 +482,20 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0451-sort-characters-by-frequency) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
