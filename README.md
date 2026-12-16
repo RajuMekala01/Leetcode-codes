@@ -61,6 +61,7 @@
 | [2182-construct-string-with-repeat-limit](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2182-construct-string-with-repeat-limit) |
 | [2325-decode-the-message](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2325-decode-the-message) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3110-score-of-a-string](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3110-score-of-a-string) |
 | [3174-clear-digits](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3760-maximum-substrings-with-distinct-start) |
