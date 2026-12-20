@@ -177,6 +177,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2104-sum-of-subarray-ranges) |
 | [3174-clear-digits](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -253,6 +254,7 @@
 | [2016-maximum-difference-between-increasing-elements](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2104-sum-of-subarray-ranges](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2104-sum-of-subarray-ranges) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -470,6 +472,7 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2104-sum-of-subarray-ranges) |
 ## Recursion
 |  |
 | ------- |
