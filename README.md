@@ -74,6 +74,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0231-power-of-two) |
@@ -198,6 +199,7 @@
 | [0035-search-insert-position](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0036-valid-sudoku) |
 | [0053-maximum-subarray](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0088-merge-sorted-array) |
