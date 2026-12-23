@@ -66,6 +66,7 @@
 | [2744-find-maximum-number-of-string-pairs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3110-score-of-a-string](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3110-score-of-a-string) |
 | [3174-clear-digits](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3174-clear-digits) |
+| [3498-reverse-degree-of-a-string](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -284,6 +285,7 @@
 | [2974-minimum-number-game](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2974-minimum-number-game) |
 | [3174-clear-digits](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3360-stone-removal-game) |
+| [3498-reverse-degree-of-a-string](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Database
 |  |
