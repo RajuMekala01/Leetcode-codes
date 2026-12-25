@@ -27,8 +27,8 @@ class Solution {
         }
 
         s1.clear();
-        Set<Character> hs = new HashSet<>();
 
+    Set<Character> hs = new HashSet<>();
 for(int boxRow = 0; boxRow < 3; boxRow++) {
     for(int boxCol = 0; boxCol < 3; boxCol++) {
 
