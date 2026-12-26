@@ -144,6 +144,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3668-restore-finishing-order) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3945-digit-frequency-score) |
 ## String Matching
 |  |
@@ -171,6 +172,7 @@
 | [2974-minimum-number-game](https://github.com/RajuMekala01/Leetcode-codes/tree/master/2974-minimum-number-game) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -276,6 +278,7 @@
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3668-restore-finishing-order) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
@@ -289,6 +292,7 @@
 | [3360-stone-removal-game](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/3842-toggle-light-bulbs) |
 ## Database
 |  |
 | ------- |
