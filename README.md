@@ -351,6 +351,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0215-kth-largest-element-in-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
@@ -388,6 +389,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0645-set-mismatch) |
