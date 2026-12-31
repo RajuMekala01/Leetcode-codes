@@ -552,4 +552,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0070-climbing-stairs) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
