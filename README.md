@@ -83,6 +83,7 @@
 | [0189-rotate-array](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1352-product-of-the-last-k-numbers) |
 | [1512-number-of-good-pairs](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1512-number-of-good-pairs) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -556,4 +557,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/RajuMekala01/Leetcode-codes/tree/master/1791-find-center-of-star-graph) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RajuMekala01/Leetcode-codes/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
